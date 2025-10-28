@@ -5,7 +5,7 @@ public class factorialNum
     public static void main(String[] args)
     {
         int num = 5;
-        int fact = 1;
+        int fact = 2;
 
         for ( int i=1; i<=num; i++)
         {
